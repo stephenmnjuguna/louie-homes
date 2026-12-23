@@ -44,7 +44,7 @@ export default function Home() {
         <div className="property-grid reveal-stagger">{properties.slice(0, 6).map((property) => <div key={property.slug} className="reveal"><PropertyCard property={property} /></div>)}</div>
       </section>
 
-      <section className="section-shell location-section" aria-labelledby="locations-title"><div className="section-heading reveal"><div><span className="eyebrow">Closer to home</span><h2 id="locations-title">Explore by <em>location.</em></h2></div><p>Start with the neighbourhoods that shape daily life around Nairobi and Kiambu.</p></div><div className="location-links reveal-stagger">{["Kenyatta Road", "Ruiru", "Kimbo", "Eastern Bypass", "Kamakis", "Membley", "Mugutha"].map((location) => <Link key={location} className="reveal" href={`/properties?location=${encodeURIComponent(location)}`}>{location}<ArrowIcon /></Link>)}</div></section>
+      <section className="section-shell location-section" aria-labelledby="locations-title"><div className="section-heading reveal"><div><span className="eyebrow">Closer to home</span><h2 id="locations-title">Explore by <em>location.</em></h2></div><p>Start with the neighbourhoods that shape daily life around Nairobi and Kiambu.</p></div><div className="location-links reveal-stagger">{["Kenyatta Road", "Ruiru", "Kimbo", "Eastern Bypass", "Kamakis", "Membley", "Mugutha"].map((location) => <div key={location} className="reveal"><Link href={`/properties?location=${encodeURIComponent(location)}`}>{location}<ArrowIcon /></Link></div>)}</div></section>
 
       <section className="story-section reveal-stagger" id="about" aria-labelledby="story-title">
         <div className="story-image reveal"><Image src="/images/residence-four.jpg" alt="Light-filled contemporary dining space with views through glass walls" fill sizes="(max-width: 900px) 100vw, 52vw" className="cover-image" /></div>
@@ -61,7 +61,7 @@ export default function Home() {
           </div>
           <p>Tell us what you&rsquo;re looking for and we&rsquo;ll help you find it.</p>
         </div>
-        <Link className="button button-dark reveal" href="/contact">Contact us <ArrowIcon /></Link>
+        <div className="reveal"><Link className="button button-dark" href="/contact">Contact us <ArrowIcon /></Link></div>
       </section>
     </main>
   );

@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useState } from "react";
 
 const links = [
@@ -37,13 +36,13 @@ export function NavLinks() {
   return (
     <nav className="desktop-nav" aria-label="Main navigation">
       {links.map((link) => (
-        <Link
+        <a
           key={link.href}
           href={link.href}
           className={active === link.section ? "is-active" : undefined}
         >
           {link.label}
-        </Link>
+        </a>
       ))}
     </nav>
   );

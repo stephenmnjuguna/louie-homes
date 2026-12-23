@@ -424,7 +424,6 @@ h1 em, h2 em { color: var(--gold); font-weight: 400; }
 .contact-cta .section-heading p { max-width: 360px; margin: 0 0 8px; color: var(--muted); font-size: 14px; line-height: 1.7; }
 .contact-cta .button { margin-top: 42px; }
 
-
 /* Active nav underline */
 .desktop-nav a.is-active::after { transform: scaleX(1); background: var(--gold); }
 
@@ -437,6 +436,8 @@ html[data-reveal-ready] .reveal { opacity: 0; transform: translateY(24px); }
 html[data-reveal-ready] .reveal.is-visible {
   animation: revealUp 750ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
   animation-delay: var(--reveal-delay, 0ms);
+  opacity: 1;
+  transform: none;
 }
 .reveal-stagger > .reveal:nth-child(1) { --reveal-delay: 0ms; }
 .reveal-stagger > .reveal:nth-child(2) { --reveal-delay: 110ms; }
