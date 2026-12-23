@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowIcon } from "./icons";
 import { MobileMenu } from "./mobile-menu";
+import { NavLinks } from "./nav-links";
 
 const links = [
   { href: "/#home", label: "Home" },
@@ -24,9 +25,7 @@ export function SiteHeader() {
     <header className="site-header">
       <div className="header-inner page-shell">
         <Brand />
-        <nav className="desktop-nav" aria-label="Main navigation">
-          {links.map((link) => <Link key={link.href} href={link.href}>{link.label}</Link>)}
-        </nav>
+        <NavLinks />
         <Link className="header-cta" href="/#finder">Find a home <ArrowIcon /></Link>
         <MobileMenu links={links} />
       </div>
