@@ -418,3 +418,8 @@ h1 em, h2 em { color: var(--gold); font-weight: 400; }
   .location-section { padding-bottom: 85px; }
   .results-actions { width: 100%; justify-content: space-between; }
 }
+
+/* Contact CTA section */
+.contact-cta { padding-bottom: 130px; }
+.contact-cta .section-heading p { max-width: 360px; margin: 0 0 8px; color: var(--muted); font-size: 14px; line-height: 1.7; }
+.contact-cta .button { margin-top: 42px; }
