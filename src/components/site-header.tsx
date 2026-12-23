@@ -4,10 +4,10 @@ import { ArrowIcon } from "./icons";
 import { MobileMenu } from "./mobile-menu";
 
 const links = [
-  { href: "/", label: "Home" },
-  { href: "/properties", label: "Properties" },
-  { href: "/about", label: "About Us" },
-  { href: "/contact", label: "Contact" },
+  { href: "/#home", label: "Home" },
+  { href: "/#properties", label: "Properties" },
+  { href: "/#about", label: "About Us" },
+  { href: "/#contact", label: "Contact" },
 ];
 
 export function Brand({ inverse = false }: { inverse?: boolean }) {
@@ -27,7 +27,7 @@ export function SiteHeader() {
         <nav className="desktop-nav" aria-label="Main navigation">
           {links.map((link) => <Link key={link.href} href={link.href}>{link.label}</Link>)}
         </nav>
-        <Link className="header-cta" href="/properties">Find a home <ArrowIcon /></Link>
+        <Link className="header-cta" href="/#finder">Find a home <ArrowIcon /></Link>
         <MobileMenu links={links} />
       </div>
     </header>
